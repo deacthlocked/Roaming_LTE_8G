@@ -84,3 +84,6 @@ case "$kind" in
 esac
 EOF
 chmod +x ~/.local/bin/gh-palette
+bind-key k display-popup -E -w 80% -h 60% "gh-palette"
+export PATH="$HOME/.local/bin:$PATH"
+bind -x '"\C-k": gh-palette' 2>/dev/null || true
